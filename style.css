@@ -865,3 +865,95 @@ body{
         transform:translateY(0);
     }
 }
+/* ===========================
+   SPECIALISTS SECTION
+=========================== */
+
+.specialists{
+    padding:100px 8%;
+    background:#f7fbff;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+    color:#0b1f38;
+    margin-bottom:25px;
+}
+
+.specialist-description{
+    max-width:1050px;
+    margin:0 auto 60px;
+    text-align:center;
+    font-size:17px;
+    line-height:1.9;
+    color:#555;
+}
+
+.specialist-container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.specialist-card{
+    width:340px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.specialist-card:hover{
+    transform:translateY(-10px);
+}
+
+.specialist-card img{
+    width:100%;
+    height:430px;
+    object-fit:cover;
+    object-position:center top;
+}
+
+.specialist-content{
+    padding:25px;
+}
+
+.specialist-content h3{
+    font-size:24px;
+    margin-bottom:8px;
+    color:#0b1f38;
+}
+
+.specialist-content span{
+    color:#0b84ff;
+    font-weight:600;
+    display:block;
+    margin-bottom:15px;
+}
+
+.specialist-content p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.doctor-btn{
+    display:inline-block;
+    width:100%;
+    text-align:center;
+    padding:14px;
+    background:#0b84ff;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.doctor-btn:hover{
+    background:#006edc;
+}
