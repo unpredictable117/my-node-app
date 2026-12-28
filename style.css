@@ -2190,3 +2190,881 @@ body{
     }
 
 }
+
+/* FIX FIRST 6 PHYSIOTHERAPY SERVICE CARDS */
+
+.service-boxes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.service-boxes .card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 0;
+    box-shadow: 0 5px 20px rgba(3, 22, 61, 0.10);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.service-boxes .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-boxes .card h3 {
+    padding: 20px 20px 10px;
+    margin: 0;
+    color: #03163d;
+}
+
+.service-boxes .card p {
+    padding: 0 20px;
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+.service-boxes .card .rf-enquire-btn {
+    margin: 15px 20px 20px;
+    align-self: flex-start;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .service-boxes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .service-boxes {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   REHABFIT - COMPLETE MOBILE RESPONSIVE DESIGN
+   ========================================== */
+
+/* PREVENT HORIZONTAL SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 15px 5%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #03163d;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: #03163d;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+
+/* MAIN SERVICE CARDS */
+
+.service-boxes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.service-boxes .card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.service-boxes .card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* SPECIALIZED SERVICES */
+
+.rf-services {
+    width: 100%;
+    padding: 60px 5%;
+}
+
+.rf-services-heading {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.rf-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.rf-service-card {
+    min-width: 0;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.rf-service-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.rf-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.rf-service-content {
+    padding: 25px;
+}
+
+.rf-service-content h3 {
+    line-height: 1.4;
+}
+
+.rf-service-content p {
+    line-height: 1.7;
+}
+
+
+/* GALLERY */
+
+.gallery {
+    width: 100%;
+    padding: 60px 5%;
+}
+
+.gallery h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+
+/* ABOUT AND GENERAL SECTIONS */
+
+section {
+    max-width: 100%;
+}
+
+section h2 {
+    font-size: clamp(26px, 3vw, 40px);
+    line-height: 1.3;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+
+/* GOOGLE REVIEWS */
+
+.google-reviews-section {
+    padding: 60px 20px;
+}
+
+.google-reviews-content {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+
+/* CONTACT FORMS */
+
+input,
+textarea,
+select {
+    max-width: 100%;
+    width: 100%;
+    font-size: 16px;
+}
+
+button,
+.rf-enquire-btn {
+    max-width: 100%;
+}
+
+
+/* TABLET VIEW */
+
+@media (max-width: 1024px) {
+
+    .service-boxes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rf-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+}
+
+
+/* MOBILE VIEW */
+
+@media (max-width: 768px) {
+
+    /* NAVIGATION */
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        padding: 10px 0;
+        background: #ffffff;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links li a {
+        display: block;
+        width: 100%;
+        padding: 14px 10px;
+        font-size: 16px;
+    }
+
+    .header-phone {
+        display: block;
+        width: 100%;
+        padding: 14px 10px;
+        font-size: 16px;
+    }
+
+
+    /* SERVICES */
+
+    .services {
+        padding: 40px 15px;
+    }
+
+    .services h2 {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .service-boxes {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0 5px;
+    }
+
+    .service-boxes .card img {
+        height: 240px;
+    }
+
+    .service-boxes .card h3 {
+        font-size: 22px;
+    }
+
+    .service-boxes .card p {
+        font-size: 16px;
+    }
+
+
+    /* SPECIALIZED SERVICES */
+
+    .rf-services {
+        padding: 45px 15px;
+    }
+
+    .rf-services-heading h2 {
+        font-size: 28px;
+    }
+
+    .rf-services-heading p {
+        font-size: 16px;
+    }
+
+    .rf-services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .rf-service-image {
+        height: 240px;
+    }
+
+    .rf-service-content {
+        padding: 20px;
+    }
+
+    .rf-service-content h3 {
+        font-size: 22px;
+    }
+
+    .rf-service-content p {
+        font-size: 16px;
+    }
+
+
+    /* GALLERY */
+
+    .gallery {
+        padding: 40px 15px;
+    }
+
+    .gallery h2 {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .gallery-grid img {
+        height: 260px;
+        border-radius: 12px;
+    }
+
+
+    /* ABOUT / GENERAL TEXT */
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    section p {
+        font-size: 16px;
+    }
+
+
+    /* BUTTONS */
+
+    .rf-enquire-btn {
+        display: inline-block;
+        padding: 13px 22px;
+        font-size: 16px;
+    }
+
+
+    /* GOOGLE REVIEWS */
+
+    .google-reviews-section {
+        padding: 45px 20px;
+    }
+
+    .google-reviews-content h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .services h2,
+    .rf-services-heading h2,
+    .gallery h2 {
+        font-size: 24px;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+    .rf-service-content {
+        padding: 15px;
+    }
+
+}
+
+/* =====================================
+   REHABFIT MOBILE LAYOUT FIX
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    body {
+        font-size: 16px;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    /* ALL SECTIONS */
+
+    section {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    section h2 {
+        font-size: 28px;
+        line-height: 1.3;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+
+    section p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    /* RECOVERY GALLERY */
+
+    .gallery {
+        width: 100%;
+        padding: 40px 15px;
+    }
+
+    .gallery h2 {
+        width: 100%;
+        font-size: 28px;
+        margin: 0 0 30px;
+        text-align: center;
+    }
+
+    .gallery-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 18px;
+        margin: 0 auto;
+    }
+
+    .gallery-grid img {
+        display: block;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 260px !important;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    /* MAIN SERVICES */
+
+    .service-boxes {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        gap: 25px;
+    }
+
+    .service-boxes .card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .service-boxes .card img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    /* SPECIAL SERVICES */
+
+    .rf-services-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100%;
+        max-width: 100%;
+        gap: 25px;
+    }
+
+    .rf-service-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .rf-service-image {
+        width: 100%;
+        height: 230px;
+    }
+
+    .rf-service-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* FAQ */
+
+    .faq-container,
+    .faq-section,
+    .faq-list {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .faq-item,
+    .faq-card,
+    .faq-question,
+    .faq-answer {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    /* FOOTER */
+
+    footer {
+        width: 100%;
+        max-width: 100%;
+        padding: 35px 20px;
+        overflow: hidden;
+    }
+
+    .footer-container,
+    .footer-content,
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        width: 100%;
+        max-width: 100%;
+        gap: 30px;
+    }
+
+    footer img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    footer h2,
+    footer h3 {
+        font-size: 24px;
+    }
+
+    footer p,
+    footer a {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    /* MOBILE MENU */
+
+    .menu-toggle {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        cursor: pointer;
+        font-size: 28px;
+        color: #03163d;
+        padding: 5px 10px;
+        position: relative;
+        z-index: 1001;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 100%;
+        position: relative;
+    }
+
+    .nav-links {
+        display: none !important;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: 100%;
+        background: #ffffff;
+        padding: 10px 0;
+        margin: 0;
+    }
+
+    .nav-links.active {
+        display: flex !important;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 14px 18px;
+        width: 100%;
+    }
+
+    .header-phone {
+        display: block;
+        width: 100%;
+        padding: 14px 18px;
+    }
+
+}
+/* MOBILE SCREEN OVERFLOW FIX */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* MOBILE GALLERY FIX */
+@media (max-width: 768px) {
+
+    .gallery {
+        width: 100%;
+        max-width: 100%;
+        padding: 40px 15px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .gallery h2 {
+        font-size: 32px;
+        line-height: 1.3;
+        text-align: center;
+        width: 100%;
+        max-width: 100%;
+        overflow-wrap: break-word;
+        margin-bottom: 25px;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .gallery-grid img {
+        display: block;
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 12px;
+        min-width: 0;
+    }
+}
+
+/* ===== REHABFIT STABLE MOBILE NAVBAR ===== */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        position: sticky !important;
+        top: 0;
+        width: 100%;
+        z-index: 99999 !important;
+        background: #ffffff;
+    }
+
+    .navbar {
+        position: relative !important;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100%;
+        padding: 12px 15px !important;
+        gap: 10px;
+        background: #ffffff;
+    }
+
+    .logo {
+        width: 160px !important;
+        max-width: 65%;
+        height: auto;
+        flex-shrink: 1;
+    }
+
+    .menu-toggle {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        position: relative !important;
+        z-index: 100000 !important;
+        flex-shrink: 0;
+        font-size: 30px;
+        cursor: pointer;
+        padding: 8px;
+        color: #03163d;
+        background: transparent;
+        border: none;
+        pointer-events: auto;
+    }
+
+    .nav-links {
+        display: none !important;
+        position: absolute !important;
+        top: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0 !important;
+        padding: 10px 0 !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+        z-index: 99999 !important;
+    }
+
+    .nav-links.active {
+        display: flex !important;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block !important;
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 16px;
+        color: #03163d !important;
+        text-align: center;
+    }
+
+    .header-phone {
+        display: none !important;
+    }
+}
