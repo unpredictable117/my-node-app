@@ -2038,3 +2038,155 @@ body{
         font-size: 14px;
     }
 }
+
+/* ===== REHABFIT PREMIUM PATIENT REVIEWS ===== */
+
+.rf-testimonials {
+    background: #f1f5f9;
+    padding: 65px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.rf-testimonials-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.rf-testimonials .rf-service-tag {
+    display: inline-block;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.rf-testimonials h2 {
+    color: #03163d;
+    font-size: 38px;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+.rf-testimonials-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+.rf-google-rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.rf-stars {
+    color: #f5a623;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.rf-rating-text {
+    color: #03163d;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.rf-google-review-btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #03163d;
+    border: 2px solid #2563eb;
+    border-radius: 30px;
+    padding: 13px 28px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 38px;
+    transition: all 0.3s ease;
+}
+
+.rf-google-review-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+.rf-testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.rf-testimonial-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(3, 22, 61, 0.06);
+    transition: all 0.3s ease;
+}
+
+.rf-testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(3, 22, 61, 0.12);
+}
+
+.rf-card-stars {
+    color: #f5a623;
+    font-size: 21px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.rf-testimonial-card p {
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.rf-testimonial-card h3 {
+    color: #2563eb;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    .rf-testimonials {
+        padding: 45px 18px;
+    }
+
+    .rf-testimonials h2 {
+        font-size: 29px;
+    }
+
+    .rf-testimonials-subtitle {
+        font-size: 14px;
+    }
+
+    .rf-testimonial-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .rf-testimonial-card {
+        padding: 25px 20px;
+    }
+
+    .rf-google-review-btn {
+        margin-bottom: 30px;
+    }
+
+}
