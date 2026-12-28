@@ -1818,3 +1818,223 @@ body{
         font-size: 21px;
     }
 }
+
+.rf-enquire-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #3b82f6;
+    color: white !important;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+.rf-enquire-btn:hover {
+    background: #03163d;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(3,22,61,0.15);
+}
+/* GOOGLE REVIEWS SECTION */
+
+.google-reviews {
+    padding: 80px 20px;
+    background: #f1f5fb;
+    text-align: center;
+}
+
+.google-reviews-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.review-tag {
+    color: #3b82f6;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.google-reviews h2 {
+    font-size: 36px;
+    color: #03163d;
+    margin: 15px 0;
+}
+
+.google-reviews p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.google-rating {
+    background: white;
+    display: inline-block;
+    padding: 30px 50px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+}
+
+.google-icon {
+    width: 30px;
+}
+
+.google-rating h3 {
+    font-size: 32px;
+    color: #03163d;
+    margin: 10px 0;
+}
+
+.google-stars {
+    color: #fbbc04;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.google-rating span {
+    display: block;
+    margin-top: 10px;
+    color: #64748b;
+}
+
+.review-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.review-btn {
+    padding: 14px 28px;
+    background: #3b82f6;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.review-btn:hover {
+    background: #03163d;
+    transform: translateY(-3px);
+}
+
+.review-btn-outline {
+    background: transparent;
+    color: #03163d !important;
+    border: 2px solid #3b82f6;
+}
+
+.review-btn-outline:hover {
+    color: white !important;
+}
+
+@media (max-width: 600px) {
+    .google-reviews h2 {
+        font-size: 28px;
+    }
+
+    .google-rating {
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   REHABFIT GOOGLE REVIEWS SECTION
+===================================== */
+
+.google-reviews-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f1f6fc;
+}
+
+.google-reviews-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.google-reviews-section h2 {
+    font-size: 36px;
+    color: #03163d;
+    margin: 20px 0;
+    font-weight: 700;
+}
+
+.google-reviews-section p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.google-reviews-section .rf-service-tag {
+    color: #3b82f6;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.google-rating {
+    margin-bottom: 30px;
+    color: #fbbc04;
+    font-size: 24px;
+}
+
+.google-rating strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 20px;
+    color: #03163d;
+}
+
+.google-reviews-section .rf-enquire-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #3b82f6;
+    color: #ffffff !important;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 35px;
+    transition: all 0.3s ease;
+}
+
+.google-reviews-section .rf-enquire-btn:hover {
+    background: #03163d;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(3, 22, 61, 0.18);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .google-reviews-section {
+        padding: 55px 20px;
+    }
+
+    .google-reviews-section h2 {
+        font-size: 28px;
+    }
+
+    .google-reviews-section p {
+        font-size: 15px;
+    }
+
+    .google-rating {
+        font-size: 20px;
+    }
+
+    .google-rating strong {
+        font-size: 18px;
+    }
+
+    .google-reviews-section .rf-enquire-btn {
+        padding: 13px 23px;
+        font-size: 14px;
+    }
+}
