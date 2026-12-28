@@ -1664,3 +1664,157 @@ body{
     align-items: center;
     justify-content: space-between;
 }
+
+/* =========================================
+   REHABFIT ADDITIONAL SERVICES SECTION
+========================================= */
+
+.rf-services {
+    padding: 90px 7%;
+    background: #f1f5fb;
+}
+
+.rf-services-heading {
+    max-width: 800px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.rf-services-heading span {
+    color: #3b82f6;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.rf-services-heading h2 {
+    color: #03163d;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.rf-services-heading p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.rf-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.rf-service-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(3, 22, 61, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rf-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(3, 22, 61, 0.14);
+}
+
+.rf-service-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.rf-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.rf-service-card:hover .rf-service-image img {
+    transform: scale(1.06);
+}
+
+.rf-service-content {
+    padding: 28px;
+}
+
+.rf-service-tag {
+    color: #3b82f6;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.rf-service-content h3 {
+    color: #03163d;
+    font-size: 23px;
+    margin: 14px 0;
+    line-height: 1.4;
+}
+
+.rf-service-content p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.rf-service-content a {
+    display: inline-block;
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.rf-service-content a:hover {
+    color: #03163d;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .rf-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rf-services-heading h2 {
+        font-size: 32px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .rf-services {
+        padding: 60px 5%;
+    }
+
+    .rf-services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .rf-services-heading h2 {
+        font-size: 28px;
+    }
+
+    .rf-services-heading p {
+        font-size: 15px;
+    }
+
+    .rf-service-image {
+        height: 230px;
+    }
+
+    .rf-service-content {
+        padding: 23px;
+    }
+
+    .rf-service-content h3 {
+        font-size: 21px;
+    }
+}
